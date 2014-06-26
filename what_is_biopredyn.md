@@ -20,6 +20,7 @@ The following languages are currently used in deliverable 7.2:
 * As a work flow description language: [Simulation Experiment Description Markup Language (SEDML)](http://sed-ml.org/)
 * For model representation: [Systems Biology Markup Language (SBML)](http://sbml.org/Main_Page)
 * As a numerical result description language: [Numerical Markup Language (NuML)](http://code.google.com/p/numl/)
+
 As a consequence, tools to be integrated in the software suite should be compatible with those technologies, when required. More specifically, dedicated parsers are used for manipulating files written in those languages: libsedml for SED-ML files, libsbml for SBML files, and libnuml for NuML files. Those libraries is currently integrated as a built-in dependencies in the BioPreDyn prototype.
 
 ### Collections of tools
@@ -32,7 +33,7 @@ Among those tools, the built-in dependencies (namely libSEDML, libSBML, libNuML,
 ### Engine
 Developed in Python, the engine of the prototype is divided into five components, as shown below:
 
-![](https://raw.githubusercontent.com/wiki/bmoreau/biopredyn/pictures/proposal_uml.png)
+![](https://raw.githubusercontent.com/wiki/bmoreau/biopredyn/pictures/prototype_uml.png)
 
 * **Model component**: for SBML model manipulation and modifications. In particular, changes in the model (such as changing the initial value of a parameter, or removing or adding elements) are implemented in this component.
 * **Simulation component**: handles the different types of simulations to be executed in the current numerical experiment. In SEDML, a simulation is defined as an algorithm along with the set of parameters it requires.
