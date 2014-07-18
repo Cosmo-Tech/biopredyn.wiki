@@ -59,7 +59,6 @@ install the package:
       cd build
       cmake ..
       make
-      make install
             
 #### Expat
 
