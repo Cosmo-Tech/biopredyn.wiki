@@ -52,8 +52,9 @@ containing `swig.exe` to the Path environment variable.
 
 Download the Windows installer (Python 2.7.X Windows Installer) from the
 [Python download page](http://www.python.org/download/), run it and
-follow the instructions. Do not use the 64-bit installer even for 64-bit
-versions of Windows.
+follow the instructions; in the "Customize Python 2.7.7" window, select
+the "Add python.exe to Path" option. Do not use the 64-bit installer even
+for 64-bit versions of Windows.
 
 #### easy\_install
 
