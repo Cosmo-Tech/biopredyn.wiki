@@ -38,7 +38,9 @@ then run the executable and follow the instructions.
 
 Download the latest Windows installer from the [Git project download
 page](http://git-scm.com/downloads), run the installer and follow the
-instructions.
+instructions; installation options can be left to their default state,
+except in the "Adjusting your PATH environment" window: choose the
+second option ("Use Git from the Windows Command Prompt").
 
 ### SWIG
 
