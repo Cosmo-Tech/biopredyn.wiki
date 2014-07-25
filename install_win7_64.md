@@ -30,8 +30,8 @@ installer and follow the instructions.
 
 ### Microsoft Visual Studio 2008
 
-Download Visual C++ 2008 Express from the [Visual Studio download
-page](http://www.microsoft.com/en-us/download/details.aspx?id=10986)
+Download [Visual C++ 2008 Express]
+(http://go.microsoft.com/?linkid=7729279)
 then run the executable and follow the instructions.
 
 ### Git
