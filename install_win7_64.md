@@ -108,7 +108,6 @@ install the package:
       cmake -G "NMake Makefiles" ..
       nmake
           
-
 ### BioPreDyn integrated software suite prototype
 
 First of all the project source code must be checked-out using `Git`.
@@ -116,7 +115,8 @@ Open a command shell, navigate to the folder where the `BioPreDyn`
 software should be installed and type:
 
       git clone https://github.com/bmoreau/biopredyn.git
-          
+      git submodule init
+      git submodule update
 
 When `Git` is done with it, open a Visual Studio 2008 Command Prompt,
 then navigate to the freshly checked-out biopredyn folder and type:
@@ -127,6 +127,5 @@ then navigate to the freshly checked-out biopredyn folder and type:
       nmake install
       ctest
           
-
 `CMake` options can be more finely tuned in `CMake` graphical user
 interface by typing the command `cmake-gui` instead of `cmake`.
