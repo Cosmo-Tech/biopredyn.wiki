@@ -75,6 +75,8 @@ Open a command shell, navigate to the folder where the `BioPreDyn`
 software should be installed and type:
 
       git clone https://github.com/bmoreau/biopredyn.git
+      git submodule init
+      git submodule update
           
 When `Git` is done with it, open a shell, navigate to the freshly
 checked-out biopredyn folder and type:
