@@ -25,23 +25,12 @@ Ubuntu (11.10 and later)
       sudo apt-get install python-numpy
       sudo apt-get install python-matplotlib
       sudo apt-get install python-scipy
+      sudo apt-get install python-glpk
       sudo pip install bioservices
 
 #### SWIG 2.0
 
       sudo apt-get install swig2.0
-            
-#### GLPK
-
-Download the latest `glpk` package (`glpk-X.Y.tar.gz`) from the
-[project download page](http://ftp.gnu.org/gnu/glpk/) and extract
-it. Navigate to the freshly created `glpk-X.Y` folder and install
-the package:
-
-      cd glpk-X.Y
-      ./configure
-      make
-      make install
 
 #### Doxygen
 
@@ -79,10 +68,9 @@ software should be installed and type:
       git submodule init
       git submodule update
           
-When `Git` is done with it, open a shell, navigate to the freshly
-checked-out biopredyn folder and type:
+When `Git` is done with it, create a BUILD folder and build the
+package:
 
-      cd biopredyn
       mkdir BUILD
       cd BUILD
       cmake ..
