@@ -1,5 +1,5 @@
 # What is the BioPreDyn software suite?
-One of BioPreDyn's main objectives is the development of a software platform integrating several tools for running dry experiments on numerical models: the BioPreDyn software suite. More specifically, this platform should be an implementation of the systems biology model building cycle, and allow the execution of **simulation work flows**. As such, it should include the following elements:
+One of BioPreDyn's main objectives is the development of a software platform integrating several tools for running dry experiments on numerical models: the BioPreDyn software suite. More specifically, this platform should be an implementation of the [systems biology model building cycle](sb_model_building_cycle), and allow the execution of **simulation work flows**. As such, it should include the following elements:
 * A **work flow** editor that allows users to edit a file describing the systems biology modeling cycle steps that should be applied to the model as part of the model life cycle;
 * A **collection of simulation libraries and tools**, capable of performing one or more of the cycle steps;
 * A **parser** for reading the work flow, describing the tasks, and passing them to the simulation engine;
