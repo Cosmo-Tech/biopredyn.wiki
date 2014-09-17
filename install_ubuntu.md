@@ -46,7 +46,7 @@ Ubuntu (11.10 and later)
             
 #### Raptor
 
-      sudo apt-get install libraptor1
+      sudo apt-get install libraptor1 libraptor1-dev
             
 ### BioPreDyn integrated software suite prototype
 
