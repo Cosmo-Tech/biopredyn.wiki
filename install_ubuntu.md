@@ -38,16 +38,7 @@ Ubuntu (11.10 and later)
             
 #### CLAPACK
 
-Download the latest `CMake` packaged version (`clapack-X.Y.Z-CMAKE.tgz`)
-from the [project home page](http://www.netlib.org/clapack), then
-extract it. Navigate to the freshly created `clapack` folder, and
-install the package:
-
-      cd clapack
-      mkdir build
-      cd build
-      cmake ..
-      make
+      sudo apt-get install liblapack-dev
             
 #### Expat
 
