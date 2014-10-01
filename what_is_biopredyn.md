@@ -21,7 +21,7 @@ The following languages are currently used in deliverable 7.2:
 * For model representation: [Systems Biology Markup Language (SBML)](http://sbml.org/Main_Page)
 * As a numerical result description language: [Numerical Markup Language (NuML)](http://code.google.com/p/numl/)
 
-As a consequence, tools to be integrated in the software suite should be compatible with those technologies, when required. More specifically, dedicated parsers are used for manipulating files written in those languages: libsedml for SED-ML files, libsbml for SBML files, and libnuml for NuML files. Those libraries are currently integrated as a built-in dependencies in the BioPreDyn prototype.
+As a consequence, tools to be integrated in the software suite should be compatible with those technologies, when required. More specifically, dedicated parsers are used for manipulating files written in those languages: libsedml for SED-ML files, libsbml for SBML files, and libnuml for NuML files. Those libraries are currently integrated as built-in dependencies in the BioPreDyn prototype.
 
 ### Collections of tools
 The BioPreDyn prototype relies on several tools for writing or reading specific file formats, running simulations, displaying results, etc, as pictured below:
