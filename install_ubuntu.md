@@ -38,7 +38,7 @@ Ubuntu (11.10 and later)
             
 #### CLAPACK
 
-      sudo apt-get install liblapack-dev
+      sudo apt-get install liblapack-dev libatlas-dev
             
 #### Expat
 
