@@ -38,7 +38,7 @@ Ubuntu 32-bit (11.10 and later)
             
 #### CLAPACK
 
-      sudo apt-get install liblapack-dev libatlas-dev
+      sudo apt-get install liblapack-dev libatlas-dev libatlas3gf-base
             
 #### Expat
 
