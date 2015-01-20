@@ -1,4 +1,4 @@
-Ubuntu (11.10 and later)
+Ubuntu 32-bit (11.10 and later)
 ---------------
 
 ### Dependencies
@@ -71,3 +71,33 @@ package:
           
 `CMake` options can be more finely tuned by using `ccmake` instead of
 `cmake`.
+
+Ubuntu 64-bit (11.10 and later)
+---------------
+
+### Dependencies
+The procedure is the same as for the 32-bit architecture, except for
+the following libraries.
+
+#### Expat
+On 64-bit architecture, ```libexpat``` must be recompiled with the
+```-fPIC``` flag. To do so, open a command prompt in a folder where
+source code will be downloaded and type:
+
+      sudo apt-get source libexpat1-dev
+      cd expat-2.1.0
+      ./configure --with-pic
+      make
+      sudo make install
+            
+#### Raptor
+The same has to be done with ```libraptor```:
+
+      sudo apt-get source libraptor1-dev
+      cd raptor_1.4.21
+      ./configure --with-pic
+      make
+      sudo make install
+
+### BioPreDyn integrated software suite prototype
+Follow the same instructions as for the 32-bit architecture.
