@@ -1,4 +1,4 @@
-Ubuntu 32-bit (11.10 and later)
+Ubuntu 11.10 and later / Debian 7.x (32-bit)
 ---------------
 
 ### Dependencies
