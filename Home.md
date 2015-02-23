@@ -6,7 +6,7 @@ Documentation
 -----
 * [What is BioPreDyn software suite?](what_is_biopredyn)
 * Installation
- * [Ubuntu (11.10 and later)](install_ubuntu)
+ * [Linux (Debian / Ubuntu)](install_ubuntu)
  * [Windows 7 (64-bit)](install_win7_64)
 
 Links
