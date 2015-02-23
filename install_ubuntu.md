@@ -26,6 +26,7 @@ Ubuntu 32-bit (11.10 and later)
       sudo apt-get install python-matplotlib
       sudo apt-get install python-scipy
       sudo apt-get install python-glpk
+      sudo apt-get install python-pyside
       sudo pip install bioservices
 
 #### SWIG 2.0
