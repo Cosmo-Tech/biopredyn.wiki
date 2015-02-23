@@ -55,7 +55,7 @@ First of all the project source code must be checked-out using `Git`.
 Open a command shell, navigate to the folder where the `BioPreDyn`
 software should be installed and type:
 
-      git clone https://github.com/bmoreau/biopredyn.git
+      git clone https://github.com/TheCoSMoCompany/biopredyn.git
       cd biopredyn
       git submodule init
       git submodule update
