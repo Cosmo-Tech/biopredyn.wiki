@@ -73,7 +73,7 @@ package:
 `CMake` options can be more finely tuned by using `ccmake` instead of
 `cmake`.
 
-Ubuntu 64-bit (11.10 and later)
+Ubuntu 11.10 and later / Debian 7.x (64-bit)
 ---------------
 
 ### Dependencies
