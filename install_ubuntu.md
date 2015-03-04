@@ -85,7 +85,7 @@ On 64-bit architecture, ```libexpat``` must be recompiled with the
 ```-fPIC``` flag. To do so, open a command prompt in a folder where
 source code will be downloaded and type:
 
-      sudo apt-get source libexpat1-dev
+      apt-get source libexpat1-dev
       cd expat-2.1.0
       ./configure --with-pic
       make
@@ -94,7 +94,7 @@ source code will be downloaded and type:
 #### Raptor
 The same has to be done with ```libraptor```:
 
-      sudo apt-get source libraptor1-dev
+      apt-get source libraptor1-dev
       cd raptor_1.4.21
       ./configure --with-pic
       make
