@@ -80,6 +80,12 @@ Ubuntu 11.10 and later / Debian 7.x (64-bit)
 The procedure is the same as for the 32-bit architecture, except for
 the following libraries.
 
+#### CLAPACK
+On 64-bit architecture, ```liblapack-pic``` must be installed instead
+of ```liblapack-dev```:
+
+      sudo apt-get install liblapack-pic libatlas-dev libatlas3gf-base
+
 #### Expat
 On 64-bit architecture, ```libexpat``` must be recompiled with the
 ```-fPIC``` flag. To do so, open a command prompt in a folder where
